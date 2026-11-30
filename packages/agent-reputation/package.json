@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "@solana/web3.js": "^1.99.0",
-    "@types/node": "^25.9.2",
+    "@types/node": "^22.20.7",
     "typescript": "^6.0.3"
   },
   "keywords": [
