@@ -36,8 +36,8 @@
     "test": "node --experimental-transform-types --test tests/zk-access.test.mjs"
   },
   "dependencies": {
-    "@noble/curves": "^1.7.0",
-    "@noble/hashes": "^1.5.0"
+    "@noble/curves": "^1.9.8",
+    "@noble/hashes": "^1.8.2"
   },
   "devDependencies": {
     "@types/node": "^25.9.2",
